@@ -4,7 +4,7 @@
 
 *No item in this design is locked without Craig Hoenderop's explicit sign-off.*
 
-**Rev 1.1 (24 Dec 2026, AEDT): working baseline awaiting Craig Hoenderop's sign-off to lock.** Reworded the opening *What this paper is* section and Headline so readers see immediately that the design has moved from passive MLI alone to the next step: **MLI plus active cryocooling**, targeting as close to zero boil-off as is practicable, with passive MLI kept as the reference baseline. Published to `github.com/Craignut/starship-station` on Craig Hoenderop's voice go-ahead, 24 Dec 2026 (AEDT). No Rev 1.0 technical figure is changed or deleted; Rev 1.0 is kept unchanged locally.
+**Rev 1.1 (24 Dec 2026, AEDT): working baseline awaiting Craig Hoenderop's sign-off to lock.** Reworded the opening *What this paper is* section and Headline so readers see immediately that the design has moved from passive MLI alone to the next step: **MLI plus active cryocooling**, targeting as close to zero boil-off as is practicable, with passive MLI kept as the reference baseline. Added **Scenario C (25-cycle reuse, $3.6M/hit hardware-only amortisation, refurb/ops excluded)** to the Headline passive boil-off cost table, the §1.2 launch-cost basis note, and §6.1 / §6.2 (scaled on Falcon 9's 25-flight accounting life per SpaceX's 2026 IPO prospectus), per Craig Hoenderop's 24 Dec 2026 voice request. Published to `github.com/Craignut/starship-station` on Craig Hoenderop's voice go-ahead, 24 Dec 2026 (AEDT). No Rev 1.0 technical figure is changed or deleted; Rev 1.0 is kept unchanged locally.
 
 **Rev 1.0 (22 Dec 2026, AEDT, local only, not published, not on GitHub, no PDF): working baseline awaiting Craig Hoenderop's sign-off to lock.** Folds in today's three Ship Station studies: Ship_Station_Housekeeping_And_Ascent_Check_Rev1.0.md, Ship_Station_ZBO_6Month_Functional_Study_Rev1.0.md and Ship_Station_SunStone_Deployment_Sequence_Rev1.0.md. **Revision numbering:** the latest Ship Station paper draft before this one is Rev 0.9, and no Ship Station paper Rev 1.0 existed on disk, so this revision is Rev 1.0, the next number after Rev 0.9. A voice-call note on 22 Dec 2026 said "Folding the honesty caveat into Rev 1.1 now." That number does not match the Ship Station paper sequence (the Booster Station paper is a separate document at Rev 1.1). No Ship Station paper revision is skipped: Rev 0.9 → Rev 1.0. **Changes:** title set to "Ship Station: Paper Draft, Rev 1.0" (labelling rule); headline gains a Rev 1.0 update block; new §2.4 (housekeeping power, SunStone margin, battery, radiator, added mass and ascent payload check); new §3.5 (6-month functional demonstration scope and the blunt honesty caveat, with its gate table); new §3.6 (SunStone physical deployment sequence and the mast mechanical catch); new §6.3 (6-month orbit-fuel savings and payback); new §8.5 (open items from today's studies); §11 gains Rev 1.0 conclusions. Why: Craig Hoenderop's calls on the voice line, 22 Dec 2026: the 6-month functional window ("we're not looking at life. We're just seeing, uh, if it'll actually work. Say for six months."), the SunStone deployment question ("how the hell we're gonna put these solar panels out"), and "So put that into the next progression on the paper." after the honest answer that the 6-month cooler run is not demonstrated. No Rev 0.9 figure is changed or deleted; Rev 0.9 text is kept and new text is added beside it. Rev 0.8 and Rev 0.9 are kept unchanged.
 
@@ -75,6 +75,7 @@ both in github.com/Craignut/booster-station, main branch.
 | Passive boil-off with MLI (reference case cancelled by the ZBO coolers, Rev 0.9) | 0.60 t/day = 723.0 L/day; 0.0400 %/day of 1,500 t | DERIVED, accepted by Craig Hoenderop 14 Dec 2026 (split into LOX and LCH4 ASSUMED) |
 | Boil-off cost, Scenario A ($45M/hit) | $18,000/day; $6.57M/year (723.0 L/day × $24.90/L blended, launch cost charged once over 1,807,407 L) | DERIVED from ASSUMED launch amortisation |
 | Boil-off cost, Scenario B ($90M/hit) | $36,000/day; $13.14M/year (723.0 L/day × $49.80/L blended, launch cost charged once over 1,807,407 L) | DERIVED from ASSUMED launch amortisation |
+| Boil-off cost, Scenario C (25-cycle, $3.6M/hit hardware-only; refurb/ops excluded) | $1,440/day; $0.526M/year ($525,600/year) (723.0 L/day × $1.99/L blended, launch cost charged once over 1,807,407 L; scaled on Falcon 9 25-flight accounting life) | DERIVED from ASSUMED 25-cycle hardware-only amortisation |
 | Dry mass with MLI | 161.71 t (161 ± 3.6 t + 0.71 t) | REPORTED (weak source, Block 2) + DERIVED |
 | Total mass with propellant | 1,661.71 t | DERIVED |
 
@@ -125,7 +126,7 @@ Starship Block 2 Ship (Ship 33 class; Ship 33 was the first Block 2 Ship, flown 
 ### 1.3 Operations inputs used later
 - Tanker delivery 100 t per flight: ASSUMED.
 - Tanker cadence 6 days: REPORTED, SpaceX's target as described by NASA OIG IG-26-004 (10 Mar 2026); not a SpaceX statement and not demonstrated. A 2-day cadence is an ASSUMED aggressive case.
-- Launch-cost basis for dollar figures: US$90.0M per dedicated Starship launch (PUBLISHED, Voyager Technologies FY2025 SEC 10-K, 10 Mar 2026); Scenario A $45M/hit (two-cycle reuse) and Scenario B $90M/hit (single cycle) are ASSUMED amortisations.
+- Launch-cost basis for dollar figures: US$90.0M per dedicated Starship launch (PUBLISHED, Voyager Technologies FY2025 SEC 10-K, 10 Mar 2026); Scenario A $45M/hit (two-cycle reuse), Scenario B $90M/hit (single cycle), and Scenario C $3.6M/hit (25-cycle hardware-only amortisation scaled on Falcon 9's 25-flight accounting life, excluding refurbishment and launch operations) are ASSUMED amortisations.
 
 ---
 
@@ -417,9 +418,17 @@ At US$45.0M/launch (ASSUMED), every figure halves:
 | 16 launches | $720.0M | $398.36/L (39,836 ¢/L) | $547.68/L (54,768 ¢/L) | $202.56/L (20,256 ¢/L) |
 | 17 launches | $765.0M | $423.26/L (42,326 ¢/L) | $581.91/L (58,191 ¢/L) | $215.22/L (21,522 ¢/L) |
 
+At US$3.6M/launch (Scenario C, ASSUMED 25-cycle hardware-only amortisation scaled on Falcon 9's 25-flight accounting life; refurbishment and launch operations excluded):
+
+| Tanker launches, at US$3.6M/launch (Scenario C, ASSUMED) | Total fill cost | Blended | LOX (78% mass) | LCH4 (22% mass) | Passive boil-off (0.60 t/day) |
+|---|---|---|---|---|---|
+| 15 launches | $54.0M | $29.88/L (2,988 ¢/L) | $41.08/L (4,108 ¢/L) | $15.19/L (1,519 ¢/L) | $21,600/day ($7.884M/year) |
+| 16 launches | $57.6M | $31.87/L (3,187 ¢/L) | $43.81/L (4,381 ¢/L) | $16.20/L (1,620 ¢/L) | $23,040/day ($8.410M/year) |
+| 17 launches | $61.2M | $33.86/L (3,386 ¢/L) | $46.55/L (4,655 ¢/L) | $17.22/L (1,722 ¢/L) | $24,480/day ($8.935M/year) |
+
 **One litre of each, at the pump in orbit (15 launches).** At US$90.0M/launch: LOX $1,026.90 + LCH4 $379.80 = **$1,406.70**. At US$45.0M/launch: LOX $513.45 + LCH4 $189.90 = **$703.35**. DERIVED.
 
-**Basis note.** These delivered prices charge the tanker launches that fill the station. They are a different basis from the headline boil-off prices of $24.90/L (Scenario A) and $49.80/L (Scenario B), which amortise the station's own pad load and launch once over 1,807,407 L. The two are not interchangeable.
+**Basis note.** These delivered prices charge the tanker launches that fill the station. They are a different basis from the headline boil-off prices of $24.90/L (Scenario A), $49.80/L (Scenario B), and $1.99/L (Scenario C), which amortise the station's own pad load and launch once over 1,807,407 L. The two are not interchangeable.
 
 **Total fuel value to refill one arriving Ship at Ship Station.** DERIVED from ASSUMED refill fractions.
 
