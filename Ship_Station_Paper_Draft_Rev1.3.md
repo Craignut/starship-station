@@ -610,3 +610,37 @@ See the revision history at the top of this draft (Rev 0.1 to Rev 1.3).
 8. 6-month functional scope: 108.0 t saved in 180 days (US$97.20M–$110.16M); full added mass repaid in 7.01 days (N+2) or 6.87 days (N+1). Thermal capacity, power, battery (2,804.8 cycles), radiator, redundancy (N+1, N+2) and payload margin: **YES**. A demonstrated 6-month run of the flight-class 90 K high-capacity cooler: **UNKNOWN** (longest published 31 days / 744 h). Zero-g multi-cooler BAC manifold integration, trajectory closure and hull configuration: **UNKNOWN**.
 9. SunStone deployment: stowed fit in the 8.0 m nose bay **YES**; Pez slot **NO**; clamshell door **UNKNOWN**; jettisonable nose cap **YES**. Rigid aft-hinged mast **NO** (3.5 m short); forward-hinged 180° flip (hinge station ≥ 10.37 m) or telescoping mast / 3.5 m forward slide closes it by geometry. Deployed wings clear the hull by 0.500 m through 360° SADA rotation. Mechanism choice, deployment dynamics and the §3.6 mechanical items stay **UNKNOWN**.
 10. **Rev 1.3 (24 Dec 2026):** The **1-month (31-day / 744 h)** active cryocooler runtime is carried as a **conservative demonstrated floor, not a replacement or swap-out schedule**: the coolers are an on-orbit experiment that may run 6 months, 1 year, or 5 years, with anything past 31 days treated as a bonus and no 1-month swap-out implied (6-month figures retained as an unproven sensitivity). For cadence context, a 1,500 t fill (15–17 tankers) fits inside the 31-day floor at ~1 tanker every 1.8–2.1 days (at 1 tanker/week, fill takes 3.5–4 months, operating in the unproven bonus regime). N+2 redundancy (14 coolers installed, 12 running, 2 spares) covers 2 failures without swap-out; on-orbit cooler replacement is **UNKNOWN** (not yet designed in). Working baseline, not locked; no PDF.
+
+---
+
+## Renders (Chronological Order)
+
+All Ship Station renders below are ordered chronologically (earliest first) and hosted in [`Craignut/Starship-Active-Cooling`](https://github.com/Craignut/Starship-Active-Cooling/tree/main/renders).
+
+### 01 — Ship Station Rev 1.3 Overview Cutaway (Pass 4)
+*24 Dec 2026, 3:13 PM AEDT*
+
+Ship Station active-cooling layout and internal cryogenic packaging cutaway.
+
+![01 — Ship Station Rev 1.3 Overview Cutaway (Pass 4)](https://raw.githubusercontent.com/Craignut/Starship-Active-Cooling/main/renders/01_ship_station_rev13_p4_2560x1440.png)
+
+### 02 — Ship Station Tile 21 Collector and Shoulder Duct Cutaway (Pass 2)
+*24 Dec 2026, 3:23 PM AEDT*
+
+Windward liquid nitrogen manifold, collector routing, and shoulder duct geometry (working baseline).
+
+![02 — Ship Station Tile 21 Collector and Shoulder Duct Cutaway (Pass 2)](https://raw.githubusercontent.com/Craignut/Starship-Active-Cooling/main/renders/02_ship_station_tile21_collector_cad_p2.png)
+
+### 03 — Ship Station Tile 21 Warmed N2 Gas Exit Path
+*24 Dec 2026, 4:39 PM AEDT*
+
+Warmed nitrogen gas exit path and shoulder vent routing.
+
+![03 — Ship Station Tile 21 Warmed N2 Gas Exit Path](https://raw.githubusercontent.com/Craignut/Starship-Active-Cooling/main/renders/03_ship_station_tile21_gas_exit_cad.png)
+
+### 04 — Ship Station Tile 21 Welded Cold Inlet Chokes
+*24 Dec 2026, 4:44 PM AEDT*
+
+Welded cold inlet flow chokes at the start of each windward cooling zone.
+
+![04 — Ship Station Tile 21 Welded Cold Inlet Chokes](https://raw.githubusercontent.com/Craignut/Starship-Active-Cooling/main/renders/04_ship_station_tile21_chokes_cad.png)
