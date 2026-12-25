@@ -123,3 +123,45 @@ Ship Station papers are separate from Booster Station. No Booster Station schema
 - [Ship Station Paper Draft, Rev 1.1 (Markdown)](./Ship_Station_Paper_Draft_Rev1.1.md) — historical, superseded
 - [Ship Station Paper Draft, Rev 1.2 (Markdown)](./Ship_Station_Paper_Draft_Rev1.2.md) — historical, superseded
 - [Ship Station Paper Draft, Rev 1.3 (Markdown)](./Ship_Station_Paper_Draft_Rev1.3.md) — latest published Ship Station paper in this repo
+
+## Ship Station — Orbital Depot (Rev 1.4)
+
+Ship Station orbital-depot variant: a Starship Block 2 Ship (Ship 33 class), 9 m × 52.1 m, 1,500 t propellant, that stays on orbit, releases its nose cap to deploy two forward roll-out solar-array wings, and does not re-enter. Rev 1.4 corrects the published Ship Station orbital depot paper Rev 1.3. Published 26 Dec 2026. Working baseline, not locked.
+
+**CONCEPT — not SpaceX hardware.**
+
+**Author:** Craig Hoenderop — Independent engineering study.
+
+### Papers
+
+- **[Ship Station: Orbital Depot — Rev 1.4 (PDF)](./Ship_Station_Orbital_Depot_Rev1.4.pdf)** — current, published 26 Dec 2026, not locked
+- [Ship Station: Orbital Depot — Rev 1.4 (Markdown)](./Ship_Station_Orbital_Depot_Rev1.4.md) — current, published 26 Dec 2026, not locked
+- [Ship Station Paper Draft, Rev 1.3 (Markdown)](./Ship_Station_Paper_Draft_Rev1.3.md) — previous published revision, kept unchanged
+
+### Orbital Depot Rev 1.4 renders (chronological, earliest first)
+
+Deterministic Blender (bpy) renders of the Ship Station orbital depot, made on 26 Dec 2026. Ship Station orbital-depot visuals only. Order is sheet order 01 → 02 → 03. Not locked.
+
+| Order | Sheet | Figure | Rev 1.4 file |
+|---|---|---|---|
+| 1 | 01 | On-orbit hero view | `renders/orbital-depot/rev1.4/01_ship_station_orbital_depot_rev14_hero_orbit.png` |
+| 2 | 02 | ZBO packaging schematic, true-scale orthographic side elevation | `renders/orbital-depot/rev1.4/02_ship_station_orbital_depot_rev14_zbo_packaging_schematic.png` |
+| 3 | 03 | Nose-cap release and forward roll-out solar-array deployment | `renders/orbital-depot/rev1.4/03_ship_station_orbital_depot_rev14_nosecap_wing_deploy.png` |
+
+#### 1 — Orbital Depot Rev 1.4, sheet 01: On-orbit hero view
+
+Block 2 Ship (Ship 33 class); stays on orbit, does not re-enter.
+
+![Ship Station: Orbital Depot Rev 1.4, sheet 01, on-orbit hero view](./renders/orbital-depot/rev1.4/01_ship_station_orbital_depot_rev14_hero_orbit.png)
+
+#### 2 — Orbital Depot Rev 1.4, sheet 02: ZBO packaging schematic
+
+True-scale orthographic side elevation. Block 2 Ship (Ship 33 class).
+
+![Ship Station: Orbital Depot Rev 1.4, sheet 02, ZBO packaging schematic](./renders/orbital-depot/rev1.4/02_ship_station_orbital_depot_rev14_zbo_packaging_schematic.png)
+
+#### 3 — Orbital Depot Rev 1.4, sheet 03: Nose-cap release and forward roll-out solar-array deployment
+
+Block 2 Ship (Ship 33 class).
+
+![Ship Station: Orbital Depot Rev 1.4, sheet 03, nose-cap release and forward roll-out solar-array deployment](./renders/orbital-depot/rev1.4/03_ship_station_orbital_depot_rev14_nosecap_wing_deploy.png)
