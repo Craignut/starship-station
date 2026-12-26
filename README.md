@@ -1,12 +1,12 @@
 # Booster Station
 
 > [!IMPORTANT]
-> **Engineering update: ~~Rev 1.5~~ → Rev 1.6 (Current — 26 Dec 2026)**
+> **Engineering update: ~~Rev 1.6~~ → Rev 1.7 (Current — 26 Dec 2026)**
 >
-> - Revision: ~~Rev 1.5~~ → **Rev 1.6 (Current — 26 Dec 2026)**
-> - Passive boil-off cost ($45M launch basis): ~~$53,305/day~~ → **$10,973/day** ($21,945/day at $90M; $878/day at $3.6M 25-cycle hardware — the earlier table charged the launch twice over Ship tank volumes)
-> - Tank station volumes (9.0 m OD cylinder, domes excluded): ~~2,495 m³ LOX + 1,901 m³ LCH4 = 4,396 m³~~ → **2,439 m³ LOX + 1,654 m³ LCH4 = 4,093 m³** (3,650 t fits under subcooled loading)
-> - Schematics S1–S6: re-rendered in deterministic Blender (bpy) with "CONCEPT — not SpaceX hardware", the four male tapered docking pins stated explicitly, and a new S4 33-position aft thrust puck view (23 Raptor 3s + 10 steel blanking plates).
+> - Revision: ~~Rev 1.6~~ → **Rev 1.7 (Current — 26 Dec 2026)**
+> - Twin skin: barrel-only outer skin over the existing 30-layer reflective foil blanket, **1,763 m²**, added mass **+7.04 t** [DERIVED]. Orbital heat leak **3.743–3.775 kW** nominal [DERIVED].
+> - Engine baseline: ~~23 sea-level Raptor 3, zero vacuum Raptors~~ → **26 sea-level Raptor 3 + 1 fixed centre Raptor 3 Vacuum**, **+30.664 t** full-RSS [DERIVED], 4-fold symmetric, zero bell overlap.
+> - Renders: three Booster Station Rev 1.7 sheets, listed earliest first (`01` → `02` → `03`).
 
 **Author:** Craig Hoenderop — Independent engineering study.
 
@@ -16,14 +16,15 @@ Booster Station and Ship Station papers are kept separate below. Booster Station
 
 ## Booster Station
 
-Stripped Super Heavy orbital depot. Rev 1.6 corrects the published Rev 1.5. Working baseline, not locked.
+Stripped Super Heavy orbital depot. Rev 1.7 adds the barrel-only twin-skinned outer hull and the locked 26 SL + 1 centre RVac engine baseline to the published Rev 1.6. Published 26 Dec 2026. Working baseline, not locked.
 
-- 23 sea-level Raptor 3 engines on the 33-position aft thrust plate, with 10 blanking plates.
+- Barrel-only twin skin on the 1,763 m² cryogenic tank barrel between stations 3.66 m and 66.0 m. Internal stringers untouched. Added mass +7.04 t [DERIVED].
+- 26 sea-level Raptor 3 engines plus 1 fixed centre Raptor 3 Vacuum on the aft thrust plate (27 active engines), with 4 outer blanking plates at slots [4, 9, 14, 19].
 - Outer side chines only, at 75° / 255°. Zero centre downrunners. No grid fins.
-- Single split bare-metal keyed LCH4 / LOX QD plate, dead-centre leeward at 180°, z = 2.6–3.5 m.
-- Four male tapered docking / locating pins, parallel to 180°: forward pair 140° / 220° at z ≈ 34.5 m; aft pair 156° / 204° at z ≈ 2.55 m.
+- Single split bare-metal keyed LCH4 / LOX QD plate, dead-centre leeward at 180°. Aft docking-pin pair and split QD plate at 4.5–5.5 m above the aft skirt base.
+- Four male tapered docking / locating pins, parallel to 180°: forward pair 140° / 220° at z ≈ 34.5 m; aft pair 156° / 204° at 4.5–5.5 m.
 - Two deployable forward solar-array wings, 19.4 m each.
-- MLI 1,763 m² / 1.32 t. 90 K ZBO cryocoolers, 18 + 2 spare.
+- 10-year operational-life target. Closed 10-year dry-mass rollup 252.127–255.702 t [DERIVED].
 - Pressure-fed, eclipse / shadow-only transfer, 0.25 m lines.
 
 Passive boil-off cost, DERIVED from the 3,650 t load (PUBLISHED) at 0.89 t/day (DERIVED):
@@ -40,7 +41,8 @@ Tank station volumes, 9.0 m outer-diameter cylinder, domes excluded (DERIVED): L
 
 | Revision | Date | Status | What it is |
 |---|---|---|---|
-| Booster Station Rev 1.6 | 26 Dec 2026 | Current correction of Rev 1.5. Published 26 Dec 2026. Not locked. | Cost, tank-station volume, male-pin wording, radiator basis, and text cleanup against Rev 1.5. |
+| Booster Station Rev 1.7 | 26 Dec 2026 | Current. Published 26 Dec 2026. Not locked. | Barrel-only twin skin, 26 SL + 1 fixed centre RVac, 10-year plant sizing, and chronological Rev 1.7 renders. |
+| Booster Station Rev 1.6 | 26 Dec 2026 | Published. Superseded by Rev 1.7. | Cost, tank-station volume, male-pin wording, radiator basis, and text cleanup against Rev 1.5. |
 | Booster Station Rev 1.5 | 25 Dec 2026 | Published. Superseded by Rev 1.6. | Leeward 180° propellant and docking layout. |
 | Booster Station Rev 1.4 | 25 Dec 2026 | Historical. Not a published revision. | Pass 4 clock-302° record. |
 | Booster Station Rev 1.3 | 24 Dec 2026 | Historical, published. | 23 engines, orbit closure. |
@@ -49,16 +51,49 @@ Tank station volumes, 9.0 m outer-diameter cylinder, domes excluded (DERIVED): L
 
 ### Papers
 
-- **[Booster Station — Rev 1.6 (PDF)](./Booster_Station_Rev1.6.pdf)** — current, not locked
-- [Booster Station — Rev 1.6 (Markdown)](./Booster_Station_Rev1.6.md) — current, not locked
+- **[Booster Station — Rev 1.7 (PDF)](./Booster_Station_Rev1.7.pdf)** — current, not locked
+- [Booster Station — Rev 1.7 (Markdown)](./Booster_Station_Rev1.7.md) — current, not locked
+- [Booster Station — Rev 1.6 (PDF)](./Booster_Station_Rev1.6.pdf) — published, superseded by Rev 1.7
+- [Booster Station — Rev 1.6 (Markdown)](./Booster_Station_Rev1.6.md) — published, superseded by Rev 1.7
 - [Booster Station Rev 1.5 (PDF)](./Booster_Station_Paper_Draft_Rev1.5.pdf) — published, superseded by Rev 1.6
 - [Booster Station Rev 1.5 (Markdown)](./Booster_Station_Paper_Draft_Rev1.5.md) — published, superseded by Rev 1.6
 - [Booster Station Rev 1.3 (Markdown)](./Booster_Station_Paper_Draft_Rev1.3.md) — historical
 - [Booster Station Rev 1.2 (Markdown)](./Booster_Station_Paper_Draft_Rev1.2.md) — historical
 
+### Booster Station Rev 1.7 renders (chronological, earliest first)
+
+Booster Station visuals only. Order is sheet order 01 → 02 → 03, earliest first. Not locked.
+
+| Order | Date (AEDT) | Sheet | Rev 1.7 file |
+|---|---|---|---|
+| 1 | 26 Dec 2026 15:56 (final composite 17:28) | Barrel-only twin-skin cross-section | `renders/booster-station-rev17/01_booster_station_rev17_twin_skin_cross_section.png` |
+| 2 | 26 Dec 2026 17:56 | Centre RVac aft engine bay, 26 SL + 1 | `renders/booster-station-rev17/02_booster_station_rev17_centre_rvac_aft_bay.png` |
+| 3 | 26 Dec 2026 18:28 | Orbital hero view, aft-looking-forward | `renders/booster-station-rev17/03_booster_station_rev17_hero_rerender.png` |
+
+#### 1 — Booster Station Rev 1.7 Schematic 1: Barrel-only twin-skin cross-section
+*26 Dec 2026 15:56 AEDT; final composite 17:28 AEDT*
+
+Barrel-only scope: 1,763 m² twin skin, +7.04 t. Internal stringers untouched. 30-layer reflective foil stack in the 35–50 mm vacuum cavity. White-coated 0.40 mm two-way beaded / dimpled 316H outer skin.
+
+![Booster Station Rev 1.7 Schematic 1: Barrel-only twin-skin cross-section](./renders/booster-station-rev17/01_booster_station_rev17_twin_skin_cross_section.png)
+
+#### 2 — Booster Station Rev 1.7 Schematic 2: Centre RVac aft engine bay
+*26 Dec 2026 17:56 AEDT*
+
+Locked baseline 26 SL + 1 centre RVac: 1 centre fixed RVac, 10 middle gimballing sea-level Raptor 3, 16 outer fixed sea-level Raptor 3, 4 outer blanking plates, 4-fold symmetric.
+
+![Booster Station Rev 1.7 Schematic 2: Centre RVac aft engine bay](./renders/booster-station-rev17/02_booster_station_rev17_centre_rvac_aft_bay.png)
+
+#### 3 — Booster Station Rev 1.7 Render 3: Orbital hero view, aft-looking-forward
+*26 Dec 2026 18:28 AEDT*
+
+Aft engine face with the centre RVac, white barrel-only twin-skin shell, bare stainless forward nose cone, twin deployable solar arrays, and radiator band on the forward barrel.
+
+![Booster Station Rev 1.7 Render 3: Orbital hero view, aft-looking-forward](./renders/booster-station-rev17/03_booster_station_rev17_hero_rerender.png)
+
 ### Booster Station Rev 1.6 schematics (chronological, earliest first)
 
-Deterministic Blender (bpy) orthographic engineering schematics. Booster Station visuals only. Order is earliest first, using the original sheet times recorded for Rev 1.5 on 25 Dec 2026. The Rev 1.6 sheets were re-rendered on 25 Dec 2026 at about 8:23 PM AEDT and are embedded below. Not locked.
+Previous published revision. Deterministic Blender (bpy) orthographic engineering schematics. Booster Station visuals only. Order is earliest first, using the original sheet times recorded for Rev 1.5 on 25 Dec 2026. The Rev 1.6 sheets were re-rendered on 25 Dec 2026 at about 8:23 PM AEDT and are embedded below. Not locked.
 
 | Order | Original sheet time (AEDT) | Sheet | Rev 1.6 file |
 |---|---|---|---|
